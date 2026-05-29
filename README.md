@@ -55,17 +55,3 @@
   ## Lizenz
 
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
-  ---
-  Einrichtungs-Checkliste (einmalig, ~10 Min)
-
-  1. Auf dem MHDBDB-Account neues, leeres Repo anlegen (z. B. mhdbdb-tei-korpus),
-  README oben einfügen.
-  2. Repo-Beschreibung setzen (das einzeilige Feld oben rechts): „Digitales Korpus
-  mittelhochdeutscher Literatur (TEI) mit semantischer Annotation".
-  3. Website-Feld auf https://dhcraft.org/mhdbdb-tei-only/ setzen.
-  4. Topics hinzufügen: tei, middle-high-german, digital-humanities, corpus,
-  medieval-literature.
-  5. Issues deaktivieren (Settings → Features), damit alle Meldungen im
-  DHCraft-Tracker landen und nicht fragmentieren.
-  6. Repo im Org-Profil pinnen, damit es die Besucher zuerst sehen.
